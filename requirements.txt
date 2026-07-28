@@ -1,0 +1,5 @@
+requests>=2.28
+matplotlib>=3.5
+# Optional: store the password in the OS keyring instead of an obfuscated file.
+# If it isn't installed the app falls back automatically.
+keyring>=23
